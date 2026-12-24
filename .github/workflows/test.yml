@@ -18,8 +18,6 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - uses: Homebrew/actions/setup-homebrew@main
-        with:
-          test-bot: false
       - name: Install and test
         run: |
           brew install ApoorvSaxena0109/tap/runthere

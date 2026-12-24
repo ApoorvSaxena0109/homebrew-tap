@@ -20,7 +20,7 @@ class Runthere < Formula
   test do
     ENV["RUNTHERE_HOME"] = testpath/"home"
     assert_match version.to_s, shell_output("#{bin}/runthere --version") unless build.head?
-    assert_match "name: runthere", shell_output("#{bin}/runthere skill")
+    assert_match "name: runthere", shell_output("#{bin}/runthere agent show")
     # Creates a certificate with cryptography and a token. Opens no port.
     assert_match(/^rt_/, shell_output("#{bin}/runthere new-token --ip 127.0.0.1"))
   end
