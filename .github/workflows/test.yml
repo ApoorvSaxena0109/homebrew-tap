@@ -1,0 +1,27 @@
+name: Test formula
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    name: install (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@main
+        with:
+          test-bot: false
+      - name: Install and test
+        run: |
+          brew install ApoorvSaxena0109/tap/runthere
+          brew test ApoorvSaxena0109/tap/runthere
+          runthere --version
