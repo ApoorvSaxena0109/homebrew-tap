@@ -3,8 +3,8 @@ class Runthere < Formula
 
   desc "Run heavy commands on another machine you own"
   homepage "https://github.com/ApoorvSaxena0109/runthere"
-  url "https://github.com/ApoorvSaxena0109/runthere/releases/download/v0.1.2/runthere-0.1.2.tar.gz"
-  sha256 "554187c67ed47644213d836704dac07753db6026390016ee5dd9275f536e857d"
+  url "https://github.com/ApoorvSaxena0109/runthere/releases/download/v0.1.3/runthere-0.1.3.tar.gz"
+  sha256 "e3bb3a952ffc349d9c7d370fa2dfd11c42063dab55c555c7464732db5b11f4da"
   license "Apache-2.0"
   head "https://github.com/ApoorvSaxena0109/runthere.git", branch: "main"
 
